@@ -1,0 +1,33 @@
+.clock {
+    background-color: black;
+    width: 300px;
+    height: 300px;
+    border: 10px solid red;
+    border-radius: 50%;
+    position: relative;
+    margin: 50px auto;
+}
+
+.number {
+  color: gold;
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  font-weight: bold;
+  top: 45%;
+  left: 48%;
+  transform: rotate(calc(30deg * var(--i) - 93deg)) translate(120px) rotate(calc(-30deg * var(--i) + 93deg));
+}
+
+.hand {
+    width: 4px;
+    height: 120px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform-origin: bottom center;
+}
+
+.hour { height: 120px; background: silver; }
+.minute { height: 100px; background: silver; }
+.second { height: 80px; background: silver; }
